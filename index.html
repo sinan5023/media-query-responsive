@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+    <script defer src="script.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav class="container">
+      <ul class="sidebar">
+        <li onclick="hideSidebar()">
+          <a href="#"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="26"
+              viewBox="0 96 960 960"
+              width="26"
+            >
+              <path
+                d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"
+              />
+            </svg>
+            ></a
+          >
+        </li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Forum</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+      <ul>
+        <li><a href="#" style="color: black">Sarah Johnson</a></li>
+        <li class="hideOnMobile"><a href="#">Blog</a></li>
+        <li class="hideOnMobile"><a href="#">Products</a></li>
+        <li class="hideOnMobile"><a href="#">About</a></li>
+        <li class="hideOnMobile"><a href="#">Forum</a></li>
+        <li class="hideOnMobile"><a href="#">Login</a></li>
+        <li class="menu-button" onclick="showSidebar()">
+          <a href="#"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="26"
+              viewBox="0 96 960 960"
+              width="26"
+            >
+              <path
+                d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"
+              />
+            </svg>
+            ></a
+          >
+        </li>
+      </ul>
+    </nav>
+    <!-- hero-Section -->
+    <section>
+      <div class="container hero-container">
+        <div class="hero-text-container">
+          <h5 class="hello-text">Hello I'm</h5>
+          <h1 class="name-heading">Sarah Jhonson</h1>
+          <h3 class="sub-heading">Creative Designer & Front-End Developer</h3>
+          <p class="hero-paragraph">
+            Passionate about crafting visually stunning and user-friendly
+            digital experiences. With a background in graphic design and a
+            strong command of front-end technologies, I bridge the gap between
+            aesthetics and functionality to build impactful web interfaces. I
+            thrive on bringing creative concepts to life through clean,
+            efficient code.
+          </p>
+          <button class="about-button">Get in Touch</button>
+        </div>
+        <div
+          class="hero-image-container"
+          style="height: 592px; width: 512px; border-radius: 1rem"
+        >
+          <img
+            src="assets/d3a0e2f5-4975-40fc-be90-36662e389ba0.jpg"
+            class="hero-image"
+            alt=""
+          />
+        </div>
+      </div>
+    </section>
+    <!-- Hero-Sectino-end -->
+    <!-- About-section -->
+    <section class="About-section">
+      <div class="container About-container">
+        <h1 class="about-heading">About</h1>
+        <p class="about-paragraph">
+          Bridging the gap between creative vision and technical execution, I
+          specialize in building beautiful and functional web interfaces. My
+          journey began with a passion for design, evolving into a love for
+          front-end development. I continuously explore new technologies to
+          deliver exceptional digital experiences.
+        </p>
+        <ul class="tech-stack-list">
+          <li>React</li>
+          <li>Typescript</li>
+          <li>Tailwind CSS</li>
+          <li>UI/UX Desing</li>
+          <li>Graphic Design</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Javascript</li>
+          <li>Responsive Design</li>
+          <li></li>
+        </ul>
+      </div>
+    </section>
+    <!-- About-section-end -->
+    <!-- card-section -->
+    <section>
+      <div class="container work-container">
+        <h1 class="work-heading">My Work</h1>
+        <p class="work-paragraph">
+          Showcasing a selection of projects that highlight my skills in UI/UX
+          design, front-end development, and creative problem-solving.
+        </p>
+        <div class="card-container">
+          <div class="card">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+
+          <div class="card card4">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+
+          <div class="card card5">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+
+          <div class="card card6">
+            <div class="image-container">
+              <img
+                src="assets/36b5919e-30dd-4e5c-8cec-7dc50203dd44.jpg"
+                alt=""
+              />
+            </div>
+            <div class="card-heading">E-commerce Dashboard Redesign</div>
+            <div class="card-description">
+              <p class="card-paragraph">
+                A modern dashboard UI for managing e-commerce sales and
+                inventory.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- card-section-end -->
+    <!-- contact-section -->
+    <section>
+      <div class="container contact-container">
+        <div class="contact-text-container">
+          <h1 class="contact-heading">Let's Connect</h1>
+          <p class="contact-paragrpah">
+            Interested in collaborating on a project or just want to say hello?
+            Feel free to reach out through the form below or connect with me on
+            social media.
+          </p>
+          <h5 class="contact-mail">sarah.johnson@example.com</h5>
+          <i class="fa-brands fa-github" style="color: #000000;"></i>
+          <i class="fa-brands fa-linkedin" style="color: #000000;"></i>
+          <i class="fa-brands fa-twitter" style="color: #000000;"></i>
+          <i class="fa-brands fa-instagram" style="color: #000000;"></i>
+
+        </div>
+        <div class="contact-form-container">
+          <div class="form">
+          <form action="">
+            <label for="email" style="display: block;">Email</label>
+            <input type="email" name="email" id="email" placeholder="Your Email Adress">
+            <label for="message" style="display: block;">message</label>
+            <input type="text" name="mesage" id="message" placeholder="Describe Youre Project">   
+            <button type="submit" class="about-button form-button" style="display: block;">Send Message</button>
+          </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact-section-end -->
+     <!-- footer-section -->
+      <footer>
+        <div class="container">
+          <h6>© 2024 Sinan. All rights reserved.</h6>
+        </div>
+      </footer>
+  </body>
+</html>
